@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}XAI Placement & Career Intelligence{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Compulsory Global Navbar -->
+    <nav class="navbar">
+        <a href="/" class="nav-brand">
+            <div class="brand-dot"></div>
+            <span>XAI CareerPortal</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="/" class="nav-link {% if request.path == '/' %}active{% endif %}">Home</a></li>
+            <li><a href="/predict-page" class="nav-link {% if request.path == '/predict-page' %}active{% endif %}">Predictor</a></li>
+            <li><a href="/analytics" class="nav-link {% if request.path == '/analytics' %}active{% endif %}">Telemetry & Graphs</a></li>
+            <li><a href="/about" class="nav-link {% if request.path == '/about' %}active{% endif %}">About XAI</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-wrapper">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

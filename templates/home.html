@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <div class="badge" style="display:inline-block; padding: 5px 12px; background: rgba(59,130,246,0.15); color: #60a5fa; border-radius: 20px; font-size: 0.8rem; margin-bottom: 15px; font-weight: 600;">
+            Next-Gen Model Interpretability
+        </div>
+        <h1>Data-Driven <span class="gradient-text">Placement Success</span> Through Explainability.</h1>
+        <p>
+            Eliminate recruitment uncertainty. Our explainable framework integrates machine learning with SHAP & LIME local attributions to pinpoint exact readiness factors, skill deficits, and 90-day action roadmaps.
+        </p>
+        <div class="hero-actions">
+            <a href="/predict-page" class="btn btn-primary">Launch Predictor &rarr;</a>
+            <a href="/analytics" class="btn btn-secondary">Inspect Model Graphs</a>
+        </div>
+    </div>
+    <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Data Analytics and Neural Network Dashboard" class="floating-mesh">
+    </div>
+</section>
+
+<section class="features-grid">
+    <div class="glass-card feature-box">
+        <div class="feature-icon">🎯</div>
+        <h3>High-Precision ML</h3>
+        <p>Evaluated on cross-validated models including Random Forest, XGBoost, and SVM for calibrated placement scoring.</p>
+    </div>
+    <div class="glass-card feature-box">
+        <div class="feature-icon">🔍</div>
+        <h3>SHAP & LIME XAI</h3>
+        <p>Get beyond black-box scores with mathematical feature attribution plots quantifying every single grade and project.</p>
+    </div>
+    <div class="glass-card feature-box">
+        <div class="feature-icon">🚀</div>
+        <h3>Gap & Path Engine</h3>
+        <p>Automatically derives domain recommendations, certifications, and high-impact capstones to bridge preparation gaps.</p>
+    </div>
+</section>
+{% endblock %}

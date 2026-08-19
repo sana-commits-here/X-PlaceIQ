@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="margin-bottom: 30px;">
+    <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 8px;">Model Performance & Explainability Telemetry</h2>
+    <p style="color: var(--text-dim);">Inspect the diagnostic plots, global SHAP feature attributions, and confusion matrices generated during training.</p>
+</div>
+
+<div class="gallery-grid">
+    <div class="glass-card graph-card">
+        <h3>Global Feature Importance (SHAP Bar)</h3>
+        <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 4px;">Aggregated absolute SHAP values across the student population.</p>
+        <img src="/static/plots/shap_global_bar.png" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'" alt="SHAP Global Bar Plot">
+    </div>
+
+    <div class="glass-card graph-card">
+        <h3>Global Feature Impact (SHAP Beeswarm)</h3>
+        <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 4px;">Distribution of positive/negative directional impacts on placement odds.</p>
+        <img src="/static/plots/shap_global_beeswarm.png" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'" alt="SHAP Global Beeswarm Plot">
+    </div>
+
+    <div class="glass-card graph-card">
+        <h3>Support Vector Machine (Confusion Matrix)</h3>
+        <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 4px;">Confusion matrix on the unseen test evaluation dataset.</p>
+        <img src="/static/plots/confusion_matrix_support_vector_machine.png" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'" alt="SVM Confusion Matrix">
+    </div>
+
+    <div class="glass-card graph-card">
+        <h3>Random Forest (Confusion Matrix)</h3>
+        <p style="font-size: 0.85rem; color: var(--text-dim); margin-top: 4px;">Ensemble benchmark confusion matrix for comparison.</p>
+        <img src="/static/plots/confusion_matrix_random_forest.png" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'" alt="Random Forest Confusion Matrix">
+    </div>
+</div>
+{% endblock %}

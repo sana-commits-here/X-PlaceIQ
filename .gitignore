@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db
+
+# Large datasets
+data/raw/student_placement_dataset_1M.csv

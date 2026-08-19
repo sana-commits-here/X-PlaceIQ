@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="margin-bottom: 30px;">
+    <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 8px;">About the XAI Placement Framework</h2>
+    <p style="color: var(--text-dim);">Bridging the gap between predictive intelligence and actionable student guidance.</p>
+</div>
+
+<div class="glass-card" style="margin-bottom: 28px;">
+    <h3 style="margin-bottom: 12px; color: var(--accent-cyan);">Why Explainable AI (XAI)?</h3>
+    <p style="line-height: 1.7; color: var(--text-dim); margin-bottom: 16px;">
+        Traditional placement prediction models function as opaque black boxes: they output a probability score without explaining <em>why</em> a candidate is deemed unplaced or what specific interventions can alter the outcome.
+    </p>
+    <p style="line-height: 1.7; color: var(--text-dim);">
+        By integrating <strong>SHAP (Shapley Additive Explanations)</strong> derived from cooperative game theory and <strong>LIME (Local Interpretable Model-Agnostic Explanations)</strong>, this framework isolates individual skill attributions and provides deterministic recommendations.
+    </p>
+</div>
+
+<div class="features-grid" style="margin-top: 0;">
+    <div class="glass-card">
+        <h4 style="color: #60a5fa; margin-bottom: 8px;">SHAP Game Theory</h4>
+        <p style="font-size: 0.9rem; color: var(--text-dim);">Computes Shapley values across all feature permutations to fairly distribute the credit for prediction deviations from the baseline expectation.</p>
+    </div>
+    <div class="glass-card">
+        <h4 style="color: var(--accent-emerald); margin-bottom: 8px;">LIME Local Surrogates</h4>
+        <p style="font-size: 0.9rem; color: var(--text-dim);">Perturbs student sample features to train an interpretable local linear surrogate model that surfaces intuitive human-readable rules.</p>
+    </div>
+    <div class="glass-card">
+        <h4 style="color: #fbbf24; margin-bottom: 8px;">Prescriptive Roadmaps</h4>
+        <p style="font-size: 0.9rem; color: var(--text-dim);">Synthesizes negative SHAP attributions against corporate cutoffs to map out 90-day learning milestones and domain capstones.</p>
+    </div>
+</div>
+{% endblock %}
