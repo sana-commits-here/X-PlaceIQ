@@ -1,8 +1,3 @@
-Here is the complete, production-ready `README.md` for your repository.
-
----
-
-```markdown
 # 🎓 Explainable AI (XAI)-Based Placement Prediction & Career Recommendation System
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -74,7 +69,7 @@ Traditional placement systems act as opaque "black boxes" — they provide a pro
 ## 📂 Repository Structure
 
 ```text
-xai-placement-recommendation/
+X-PlaceIQ/
 │
 ├── artifacts/
 │   ├── models/            # Serialized best-performing ML model (best_model.joblib)
@@ -126,8 +121,8 @@ xai-placement-recommendation/
 ### 1. Clone Repository & Setup Virtual Environment
 
 ```bash
-git clone [https://github.com/your-username/xai-placement-recommendation.git](https://github.com/your-username/xai-placement-recommendation.git)
-cd xai-placement-recommendation
+git clone https://github.com/sana-commits-here/X-PlaceIQ.git
+cd X-PlaceIQ
 
 # Create virtual environment
 python -m venv venv
@@ -242,7 +237,3 @@ Where $\pi_x(z)$ represents the exponential distance kernel measuring proximity 
 ## 📜 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
-
-```
-
-```
